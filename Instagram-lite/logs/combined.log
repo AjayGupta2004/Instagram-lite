@@ -5,3 +5,10 @@
 {"analyzed":3,"counts":{"abusive":0,"negative":1,"neutral":0,"positive":2},"level":"info","message":"Comments analyzed","postId":"6ab5353c82577d1f7afe194d","timestamp":"2026-11-12T10:08:44.819Z","userId":"6ab52eec82577d1f7afe1927"}
 {"commentId":"6af592f9fc750cc7f8de1c63","level":"info","message":"Comment created","postId":"6ab5353c82577d1f7afe194d","timestamp":"2026-11-12T10:20:41.576Z","userId":"6ab52eec82577d1f7afe1927"}
 {"analyzed":4,"counts":{"abusive":1,"negative":1,"neutral":0,"positive":2},"level":"info","message":"Comments analyzed","postId":"6ab5353c82577d1f7afe194d","timestamp":"2026-11-12T10:20:53.073Z","userId":"6ab52eec82577d1f7afe1927"}
+{"level":"info","message":"MongoDB connected","timestamp":"2026-11-27T05:50:12.242Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2026-11-27T05:53:20.969Z"}
+{"level":"info","message":"Server running on port 5001","timestamp":"2026-11-27T05:53:20.978Z"}
+{"level":"warn","message":"Invalid or expired token","method":"GET","path":"/api/notifications","status":401,"timestamp":"2026-11-27T05:53:47.318Z"}
+{"level":"warn","message":"Invalid or expired token","method":"GET","path":"/api/notifications","status":401,"timestamp":"2026-11-27T05:53:47.322Z"}
+{"level":"info","message":"User registered","timestamp":"2026-11-27T05:54:02.739Z","userId":"6b091afadcb7c5e533c17802","username":"ajay"}
+{"level":"info","message":"User logged in","timestamp":"2026-11-27T05:54:12.228Z","userId":"6b091afadcb7c5e533c17802","username":"ajay"}
